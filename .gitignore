@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# raw Kaggle data: download it yourself (see README)
+data/raw/*.csv
+# large generated file
+data/processed/master_order_items.csv
